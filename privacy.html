@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>隐私政策 · 翻翻单词</title>
+  <meta name="description" content="翻翻单词（Fun Words）隐私政策：纯本地离线运行，不收集任何个人数据。">
+  <style>
+    :root {
+      --bg: #fcf9f1;
+      --surface: #ffffff;
+      --ink: #332b26;
+      --sub: #73665c;
+      --line: #e8decf;
+      --accent: #f58038;
+      --accent-dark: #c2571a;
+      --green: #33ad70;
+      --green-soft: #edfbf2;
+      --shadow: 0 8px 24px rgba(115, 92, 71, 0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.75;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    nav {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      margin-bottom: 18px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    nav a { color: var(--sub); text-decoration: none; }
+    nav a:hover { color: var(--accent-dark); }
+    .card {
+      background: var(--surface);
+      border: 1.5px solid var(--line);
+      border-radius: 28px;
+      padding: 32px 28px;
+      box-shadow: var(--shadow);
+    }
+    .summary {
+      background: var(--green-soft);
+      border: 1.5px solid rgba(51, 173, 112, 0.28);
+      border-radius: 18px;
+      padding: 16px 18px;
+      margin: 18px 0 24px;
+      font-size: 15px;
+      font-weight: 600;
+      color: #1f7a4d;
+    }
+    h1 { margin: 0 0 6px; font-size: 30px; }
+    .meta { color: var(--sub); font-size: 13px; margin: 0; }
+    h2 {
+      margin: 26px 0 8px;
+      font-size: 19px;
+      padding-left: 12px;
+      border-left: 4px solid var(--accent);
+    }
+    p, li { color: #463c35; font-size: 15px; }
+    ul { padding-left: 20px; margin: 8px 0; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent-dark); }
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      color: var(--sub);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="index.html">← 返回首页</a>
+      <span>·</span>
+      <a href="support.html">技术支持</a>
+    </nav>
+
+    <main class="card">
+      <h1>隐私政策</h1>
+      <p class="meta">应用名称：翻翻单词（LittleWords / Fun Words） · 生效日期：2026 年 12 月 26 日</p>
+
+      <div class="summary">
+        核心承诺：「翻翻单词」是一款纯本地离线的少儿英语学习应用。我们<strong>不收集、不上传、不共享、不出售</strong>任何您或孩子的个人信息，应用内<strong>无广告、无账号系统、无第三方统计或追踪 SDK</strong>。
+      </div>
+
+      <h2>1. 我们收集的信息</h2>
+      <p>我们不会收集任何个人身份信息（如姓名、邮箱、电话、位置、设备标识符、使用行为分析或录音/照片数据）。应用不需要注册或登录即可使用。</p>
+
+      <h2>2. 本地存储的数据</h2>
+      <p>为了记录学习进度，应用仅在您的设备本地（通过系统 <code>UserDefaults</code>）保存以下数据：</p>
+      <ul>
+        <li>个性化设置（例如朗读语速、自动朗读、音色偏好、音效开关）。</li>
+        <li>学习进度（已掌握单词、错词本、每日统计及小类全对荣誉）。</li>
+        <li>本地缓存的完整版解锁状态（仅用于优化启动体验，实际权益以 Apple StoreKit 验证结果为准）。</li>
+      </ul>
+      <p>以上数据仅保存在您的设备中，不会传输到我们的服务器。您可以随时在「家长设置 → 重置学习记录」中清除所有学习数据，或通过卸载应用彻底删除。</p>
+
+      <h2>3. 学习进度备份（导出与导入）</h2>
+      <p>当您在「家长设置 → 进度备份」中主动点击「导出进度」或「导入恢复」时，应用仅通过 Apple 系统文件选择器（<code>UIDocumentPicker</code>）在您指定的位置读写 JSON 文件。文件由您自行保管，我们无法访问。</p>
+
+      <h2>4. 应用内购买（StoreKit）</h2>
+      <p>应用提供一次性的「解锁全部单词」非消耗型买断内购，交易全程由 Apple App Store（StoreKit）安全处理。我们不会接触、存储或处理您的银行卡号、账单地址或 Apple 账户密码。交易验证与「恢复购买」均通过 Apple 官方接口完成。</p>
+
+      <h2>5. 儿童隐私保护</h2>
+      <p>本应用专为儿童与家长设计，严格遵循儿童隐私保护原则：无广告、无外部社交或跟踪链接、不收集儿童个人数据，并在发起内购或恢复购买前设有家长算术验证（Parental Gate）。</p>
+
+      <h2>6. 音频与插图素材说明</h2>
+      <p>应用内置的 745 个单词及全部图片、发音均已打包在安装包内，离线播放，无需联网下载。单词发音为 AI 合成语音，插图为 AI 生成素材。</p>
+
+      <h2>7. 隐私政策更新</h2>
+      <p>如果未来版本涉及任何数据处理方式的变更，我们会及时更新本页面并调整生效日期。</p>
+
+      <h2>8. 联系我们</h2>
+      <p>如您对本隐私政策有任何疑问或建议，请通过电子邮件联系我们：<a href="mailto:next_iosapp_feedback@hotmail.com">next_iosapp_feedback@hotmail.com</a></p>
+    </main>
+
+    <footer>
+      <p><a href="index.html">首页</a> · <a href="support.html">技术支持</a> · © 2026 翻翻单词</p>
+    </footer>
+  </div>
+</body>
+</html>
